@@ -40,13 +40,7 @@ Le projet est structuré de la manière suivante :
 
   - `layout.vue` : Composant de mise en page qui définit la structure de base de toutes les pages de l'application.
 
-- `public` : Ce répertoire contient les ressources statiques de l'application, telles que les images.
-
-- `README.md` : Fichier de documentation du projet, qui contient des informations sur l'installation, l'utilisation et la structure du projet.
-
-- `package.json` : Fichier de configuration de npm qui répertorie les dépendances du projet et définit les scripts npm.
-
-- `vite.config.js` : Fichier de configuration de Vite, le bundler utilisé pour construire l'application Vue.js.
+  - `package.json` : Fichier de configuration de npm qui répertorie les dépendances du projet et définit les scripts npm.
 
 A savoir que tout est en anglais.
 

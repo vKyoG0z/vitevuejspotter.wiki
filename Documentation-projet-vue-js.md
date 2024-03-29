@@ -22,15 +22,27 @@ Consultez la liste des personnages clés de l'univers de Harry Potter. Vous pouv
 Le projet est structuré de la manière suivante :
 
 - `src` : Ce répertoire contient tout le code source de l'application Vue.js.
+
   - `components` : Contient les composants Vue utilisés pour construire les différentes pages de l'application.
+
   - `router.js` : Fichier de configuration du routeur Vue Router, qui définit les différentes routes de l'application.
+
   - `App.vue` : Composant racine de l'application, qui contient le point d'entrée pour l'affichage des différentes pages.
+
   - `main.js` : Fichier principal de l'application Vue.js, qui initialise l'application et configure les plugins nécessaires.
+
   - `style.css` : Feuille de style globale de l'application.
+
   - `layout.vue` : Composant de mise en page qui définit la structure de base de toutes les pages de l'application.
+
 - `public` : Ce répertoire contient les ressources statiques de l'application, telles que les images.
+
 - `README.md` : Fichier de documentation du projet, qui contient des informations sur l'installation, l'utilisation et la structure du projet.
+
 - `package.json` : Fichier de configuration de npm qui répertorie les dépendances du projet et définit les scripts npm.
+
 - `vite.config.js` : Fichier de configuration de Vite, le bundler utilisé pour construire l'application Vue.js.
+
+A savoir que tout est en anglais.
 
 Cette structure permet une organisation claire du code source de l'application, facilitant ainsi le développement et la maintenance du projet.

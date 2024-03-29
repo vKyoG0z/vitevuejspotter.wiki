@@ -18,6 +18,11 @@ Découvrez les différents livres de la saga Harry Potter. Utilisez la fonction 
 ## Page des Personnages
 Consultez la liste des personnages clés de l'univers de Harry Potter. Vous pouvez rechercher des personnages spécifiques et naviguer entre les différentes pages de personnages grâce à la pagination.
 
+## Technologie utilisé pour le projet
+
+- `Axios` : Nous avons utilisé axios afin de récupérer des données depuis l'API PotterDB.
+- `Vue router` : Nous avons utilisé Vue router pour la navigation entre les différentes pages de l'application.
+
 ## Structure du Projet
 Le projet est structuré de la manière suivante :
 
